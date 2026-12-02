@@ -17,7 +17,7 @@
       <span class="brand">IFZ // UTT</span>
       <ul class="nav-links">
         <li><a href="#sobre-mi">Perfil</a></li>
-        <li><a href="#proyecto">Proyecto</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
         <li><a href="#stack">Stack</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
@@ -31,10 +31,10 @@
       <h1 class="hero-title">Iván Alfonso Flores Zayas</h1>
       <p class="hero-subtitle">
         Estudiante de Ingeniería en Desarrollo y Gestión de Software en la <strong>UTT</strong>. 
-        Enfocado en arquitectura de bases de datos relacionales, lógica de negocio en backend y sistemas limpios sin fricción.
+        Enfocado en arquitectura de bases de datos relacionales, desarrollo web con CMS/E-commerce y producción multimedia.
       </p>
       <div class="hero-actions">
-        <a href="#proyecto" class="btn btn-primary">Ver Caso de Estudio</a>
+        <a href="#proyectos" class="btn btn-primary">Ver Proyectos</a>
         <a href="https://github.com/IvanZayas" target="_blank" class="btn btn-ghost">GitHub ↗</a>
       </div>
     </section>
@@ -45,28 +45,29 @@
     <section id="sobre-mi" class="section grid-2">
       <div>
         <h2 class="section-label">01 // PERFIL</h2>
-        <h3 class="section-heading">Construyendo lógica sólida desde los datos.</h3>
+        <h3 class="section-heading">Construyendo lógica sólida y experiencias digitales.</h3>
       </div>
       <div class="section-body">
         <p>
-          Actualmente curso la carrera de Desarrollo de Software Multiplataforma en la Universidad Tecnológica de Tijuana. Mi enfoque combina el diseño estructurado de información con código legible y validaciones estrictas.
+          Actualmente curso la carrera de Desarrollo de Software Multiplataforma en la Universidad Tecnológica de Tijuana. Mi enfoque combina el diseño estructurado de bases de datos con la implementación práctica de plataformas web.
         </p>
         <p>
-          Me interesa resolver problemas operativos reales mediante software confiable, cuidando tanto la integridad referencial en el servidor como la claridad en la experiencia del usuario final.
+          Además del desarrollo en Python y SQL, cuento con experiencia creando tiendas en línea funcionales con WordPress y WooCommerce, así como edición de contenido audiovisual dinámico en CapCut.
         </p>
       </div>
     </section>
 
     <hr class="divider">
 
-    <!-- Proyecto Principal -->
-    <section id="proyecto" class="section">
+    <!-- Proyectos -->
+    <section id="proyectos" class="section">
       <div class="section-header">
-        <h2 class="section-label">02 // PROYECTO DESTACADO</h2>
-        <span class="tag-pill">Base de Datos & Backend</span>
+        <h2 class="section-label">02 // PROYECTOS DESTACADOS</h2>
+        <span class="tag-pill">Software & Web</span>
       </div>
 
-      <article class="project-card">
+      <!-- Proyecto 1: Digital Sport Manager -->
+      <article class="project-card" style="margin-bottom: 36px;">
         <div class="project-top">
           <div>
             <h3 class="project-title">Digital Sport Manager</h3>
@@ -100,15 +101,15 @@
             <ul class="feature-list">
               <li><strong>Control de Concurrencia:</strong> Detección automática de empalmes por fecha, rango horario y estado de mantenimiento en espacios deportivos.</li>
               <li><strong>Integridad de Datos:</strong> Bajas lógicas mediante estatus (<em>activo/inactivo</em>) para evitar pérdida accidental de historial de socios y pagos.</li>
-              <li><strong>Automatización:</strong> Cálculo dinámico de edad para asignación de categorías y actualización de vigencia de membresías (<em>vigente, por vencer, vencida</em>).</li>
+              <li><strong>Automatización:</strong> Cálculo dinámico de edad para asignación de categorías y actualización de vigencia de membresías.</li>
             </ul>
           </div>
           <div>
             <h4>Implementación Técnica</h4>
             <ul class="feature-list">
               <li><strong>Modelado Completo:</strong> Diagrama Entidad-Relación (DER), Modelo Relacional y Diccionario de Datos documentado.</li>
-              <li><strong>Consultas Avanzadas:</strong> Uso de <code>INNER/LEFT JOIN</code>, subconsultas y agrupaciones para detección de horarios simultáneos e historial activo.</li>
-              <li><strong>Interfaz CLI en Python:</strong> Menús interactivos con confirmación estricta <code>(S/N)</code>, control de inventario y reintentos ante entradas inválidas.</li>
+              <li><strong>Consultas Avanzadas:</strong> Uso de <code>INNER/LEFT JOIN</code>, subconsultas y agrupaciones para detección de horarios simultáneos.</li>
+              <li><strong>Interfaz CLI en Python:</strong> Menús interactivos con confirmación estricta <code>(S/N)</code> y validación de inventario.</li>
             </ul>
           </div>
         </div>
@@ -119,6 +120,40 @@
           <span>MySQL Workbench</span>
           <span>SQL Relacional</span>
           <span>Modelado ER</span>
+        </div>
+      </article>
+
+      <!-- Proyecto 2: Sitio Web E-commerce Local -->
+      <article class="project-card">
+        <div class="project-top">
+          <div>
+            <h3 class="project-title">Plataforma Web & E-Commerce</h3>
+            <p class="project-context">Desarrollo en Entorno Local · WordPress & WooCommerce</p>
+          </div>
+          <span class="tag-pill">Desarrollo Local</span>
+        </div>
+
+        <p class="project-desc">
+          Diseño y configuración integral de un sitio web con catálogo comercial desarrollado en servidor local. Estructurado para ofrecer navegación limpia, gestión de inventario de productos, carrito de compras y diseño adaptable a dispositivos móviles.
+        </p>
+
+        <!-- Galería de capturas del proyecto local -->
+        <div class="project-gallery">
+          <figure class="gallery-item">
+            <img src="proyecto-wp-1.png" alt="Vista principal del proyecto WordPress">
+            <figcaption>Vista principal y estructura de navegación</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="proyecto-wp-2.png" alt="Catálogo WooCommerce">
+            <figcaption>Gestión de catálogo y productos en WooCommerce</figcaption>
+          </figure>
+        </div>
+
+        <div class="tech-stack-row">
+          <span>WordPress</span>
+          <span>WooCommerce</span>
+          <span>Diseño Responsivo</span>
+          <span>HTML5 & CSS3</span>
         </div>
       </article>
     </section>
@@ -132,19 +167,21 @@
         <h3 class="section-heading">Stack Técnico</h3>
       </div>
       <div class="skill-group">
-        <h4>Lenguajes & Lógica</h4>
+        <h4>Desarrollo & Datos</h4>
         <ul>
           <li>Python (CLI, Validación de datos)</li>
-          <li>SQL (DDL, DML, Consultas complejas)</li>
+          <li>MySQL & SQL Relacional</li>
+          <li>MySQL Workbench (DER / MR)</li>
           <li>HTML5 & CSS3</li>
+          <li>Git & GitHub</li>
         </ul>
       </div>
       <div class="skill-group">
-        <h4>Datos & Control</h4>
+        <h4>Web, CMS & Multimedia</h4>
         <ul>
-          <li>MySQL / phpMyAdmin</li>
-          <li>MySQL Workbench (DER / MR)</li>
-          <li>Git & GitHub</li>
+          <li>WordPress (Maquetación y gestión)</li>
+          <li>WooCommerce (Catálogos y tiendas)</li>
+          <li>CapCut (Edición de video y contenido)</li>
         </ul>
       </div>
     </section>
@@ -158,7 +195,7 @@
       </div>
       <div class="footer-links">
         <a href="https://github.com/IvanZayas" target="_blank">GitHub (@IvanZayas)</a>
-        <a href="#proyecto">Digital Sport Manager</a>
+        <a href="#proyectos">Proyectos</a>
       </div>
     </div>
     <p class="copyright">© 2026 Iván Alfonso Flores Zayas · Tijuana, B.C.</p>
