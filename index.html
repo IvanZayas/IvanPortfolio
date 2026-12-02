@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iván Flores Zayas | Desarrollo de Software Multiplataforma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient-glow"></div>
+
+  <header class="container">
+    <nav class="navbar">
+      <span class="brand">IFZ // UTT</span>
+      <ul class="nav-links">
+        <li><a href="#sobre-mi">Perfil</a></li>
+        <li><a href="#proyecto">Proyecto</a></li>
+        <li><a href="#stack">Stack</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <section class="hero">
+      <p class="eyebrow">DESARROLLO DE SOFTWARE MULTIPLATAFORMA · TIJUANA, B.C.</p>
+      <h1 class="hero-title">Iván Alfonso Flores Zayas</h1>
+      <p class="hero-subtitle">
+        Estudiante de Ingeniería en Desarrollo y Gestión de Software en la <strong>UTT</strong>. 
+        Enfocado en arquitectura de bases de datos relacionales, lógica de negocio en backend y sistemas limpios sin fricción.
+      </p>
+      <div class="hero-actions">
+        <a href="#proyecto" class="btn btn-primary">Ver Caso de Estudio</a>
+        <a href="https://github.com/IvanZayas" target="_blank" class="btn btn-ghost">GitHub ↗</a>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- Sobre Mí -->
+    <section id="sobre-mi" class="section grid-2">
+      <div>
+        <h2 class="section-label">01 // PERFIL</h2>
+        <h3 class="section-heading">Construyendo lógica sólida desde los datos.</h3>
+      </div>
+      <div class="section-body">
+        <p>
+          Actualmente curso la carrera de Desarrollo de Software Multiplataforma en la Universidad Tecnológica de Tijuana. Mi enfoque combina el diseño estructurado de información con código legible y validaciones estrictas.
+        </p>
+        <p>
+          Me interesa resolver problemas operativos reales mediante software confiable, cuidando tanto la integridad referencial en el servidor como la claridad en la experiencia del usuario final.
+        </p>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- Proyecto Principal -->
+    <section id="proyecto" class="section">
+      <div class="section-header">
+        <h2 class="section-label">02 // PROYECTO DESTACADO</h2>
+        <span class="tag-pill">Base de Datos & Backend</span>
+      </div>
+
+      <article class="project-card">
+        <div class="project-top">
+          <div>
+            <h3 class="project-title">Digital Sport Manager</h3>
+            <p class="project-context">Sistema de Gestión Integral para el Club Deportivo de los Zonkeys</p>
+          </div>
+          <a href="https://github.com/IvanZayas" target="_blank" class="btn btn-outline">Ver Repositorios ↗</a>
+        </div>
+
+        <p class="project-desc">
+          Sistema desarrollado para reemplazar el control manual en papel y hojas de cálculo de un club deportivo. Centraliza la administración de socios, entrenadores, membresías, inventario de equipamiento y reservas de canchas mediante un modelo relacional normalizado.
+        </p>
+
+        <div class="project-metrics">
+          <div class="metric">
+            <span class="metric-value">16</span>
+            <span class="metric-label">Tablas Relacionales (MySQL)</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value">0%</span>
+            <span class="metric-label">Traslapes de Horario</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value">CRUD + CLI</span>
+            <span class="metric-label">Validación en Tiempo Real</span>
+          </div>
+        </div>
+
+        <div class="project-details grid-2">
+          <div>
+            <h4>Arquitectura y Soluciones Clave</h4>
+            <ul class="feature-list">
+              <li><strong>Control de Concurrencia:</strong> Detección automática de empalmes por fecha, rango horario y estado de mantenimiento en espacios deportivos.</li>
+              <li><strong>Integridad de Datos:</strong> Bajas lógicas mediante estatus (<em>activo/inactivo</em>) para evitar pérdida accidental de historial de socios y pagos.</li>
+              <li><strong>Automatización:</strong> Cálculo dinámico de edad para asignación de categorías y actualización de vigencia de membresías (<em>vigente, por vencer, vencida</em>).</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Implementación Técnica</h4>
+            <ul class="feature-list">
+              <li><strong>Modelado Completo:</strong> Diagrama Entidad-Relación (DER), Modelo Relacional y Diccionario de Datos documentado.</li>
+              <li><strong>Consultas Avanzadas:</strong> Uso de <code>INNER/LEFT JOIN</code>, subconsultas y agrupaciones para detección de horarios simultáneos e historial activo.</li>
+              <li><strong>Interfaz CLI en Python:</strong> Menús interactivos con confirmación estricta <code>(S/N)</code>, control de inventario y reintentos ante entradas inválidas.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tech-stack-row">
+          <span>Python</span>
+          <span>MySQL</span>
+          <span>MySQL Workbench</span>
+          <span>SQL Relacional</span>
+          <span>Modelado ER</span>
+        </div>
+      </article>
+    </section>
+
+    <hr class="divider">
+
+    <!-- Habilidades Técnicas -->
+    <section id="stack" class="section grid-3">
+      <div>
+        <h2 class="section-label">03 // HERRAMIENTAS</h2>
+        <h3 class="section-heading">Stack Técnico</h3>
+      </div>
+      <div class="skill-group">
+        <h4>Lenguajes & Lógica</h4>
+        <ul>
+          <li>Python (CLI, Validación de datos)</li>
+          <li>SQL (DDL, DML, Consultas complejas)</li>
+          <li>HTML5 & CSS3</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h4>Datos & Control</h4>
+        <ul>
+          <li>MySQL / phpMyAdmin</li>
+          <li>MySQL Workbench (DER / MR)</li>
+          <li>Git & GitHub</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto" class="container footer">
+    <div class="footer-content">
+      <div>
+        <p class="footer-title">¿Conectamos?</p>
+        <p class="footer-sub">Disponible para colaboraciones, proyectos académicos y oportunidades de desarrollo.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/IvanZayas" target="_blank">GitHub (@IvanZayas)</a>
+        <a href="#proyecto">Digital Sport Manager</a>
+      </div>
+    </div>
+    <p class="copyright">© 2026 Iván Alfonso Flores Zayas · Tijuana, B.C.</p>
+  </footer>
+</body>
+</html>
